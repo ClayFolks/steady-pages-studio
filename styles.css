@@ -210,3 +210,12 @@ select{background:var(--card);color:var(--text);border:var(--border);border-radi
  .main-nav{gap:0 11px}
  .main-nav a{font-size:11px}
 }
+
+/* Place the mobile GitHub link beside the brand. */
+@media(max-width:700px){
+ .nav-inner{grid-template-columns:1fr auto;align-items:center;position:relative}
+ .nav-inner>.brand{grid-column:1;grid-row:1}
+ .nav-inner>.search{grid-column:1/-1;grid-row:2}
+ .nav-inner>.main-nav{grid-column:1/-1;grid-row:3;justify-content:space-between;gap:0 10px;flex-wrap:nowrap}
+ .main-nav .github-link{position:absolute;right:0;top:13px}
+}
