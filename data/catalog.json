@@ -865,6 +865,54 @@
       ]
     },
     {
+      "id": "json-tree-inspector",
+      "title": "JSON Tree Inspector | Free Preview, Pro with All-Access Pass",
+      "price": "All-Access",
+      "sortPrice": 29.99,
+      "url": "https://clayfolks.github.io/json-tree-inspector/",
+      "app": true,
+      "image": "covers/json-tree-inspector.jpg",
+      "categories": [
+        "apps"
+      ]
+    },
+    {
+      "id": "calisthenics-progress-lab",
+      "title": "Calisthenics Progression Lab | Free Preview, Pro with All-Access Pass",
+      "price": "All-Access",
+      "sortPrice": 29.99,
+      "url": "https://clayfolks.github.io/calisthenics-progress-lab/",
+      "app": true,
+      "image": "covers/calisthenics-progress-lab.jpg",
+      "categories": [
+        "apps"
+      ]
+    },
+    {
+      "id": "sql-join-studio",
+      "title": "SQL Join Studio | Free Preview, Pro with All-Access Pass",
+      "price": "All-Access",
+      "sortPrice": 29.99,
+      "url": "https://clayfolks.github.io/sql-join-studio/",
+      "app": true,
+      "image": "covers/sql-join-studio.jpg",
+      "categories": [
+        "apps"
+      ]
+    },
+    {
+      "id": "debt-snowball-arena",
+      "title": "Debt Payoff Arena | Free Preview, Pro with All-Access Pass",
+      "price": "All-Access",
+      "sortPrice": 29.99,
+      "url": "https://clayfolks.github.io/debt-snowball-arena/",
+      "app": true,
+      "image": "covers/debt-snowball-arena.jpg",
+      "categories": [
+        "apps"
+      ]
+    },
+    {
       "id": "uF73g",
       "title": "Hallucination Hunter Pro Unlock",
       "price": "$4.99",
@@ -1160,6 +1208,10 @@
       "SkimI",
       "CJ7af",
       "CNih5",
+      "json-tree-inspector",
+      "calisthenics-progress-lab",
+      "sql-join-studio",
+      "debt-snowball-arena",
       "uF73g",
       "6UJT7",
       "Zf7NU",

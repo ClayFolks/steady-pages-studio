@@ -37,7 +37,7 @@
   }
   function cover(p, cls = "cover", eager = false) {
     const a = external(cls, p);
-    a.setAttribute("aria-label", p.title + " — view on Payhip (opens in a new tab)");
+    a.setAttribute("aria-label", p.title + (p.app ? " — open the live app (opens in a new tab)" : " — view on Payhip (opens in a new tab)"));
     const img = el("img");
     img.src = p.image;
     img.alt = p.title;
@@ -70,8 +70,8 @@
     title.title = p.title;
     h.append(title);
     const buy = external("buy", p);
-    buy.append(el("span", "", "Buy on Payhip"), el("span", "", "→"));
-    buy.setAttribute("aria-label", "Buy " + p.title + " on Payhip (opens in a new tab)");
+    buy.append(el("span", "", p.app ? "Open Live App" : "Buy on Payhip"), el("span", "", "→"));
+    buy.setAttribute("aria-label", p.app ? "Open " + p.title + " (opens in a new tab)" : "Buy " + p.title + " on Payhip (opens in a new tab)");
     body.append(meta, h, buy);
     article.append(body);
     return article;
@@ -172,12 +172,12 @@
     list = list.filter(p => {
       if (!matches(p, query)) return false;
       if (filter === "any") return true;
-      const bundle = /bundle|all-access pass/i.test(p.title);
+      const bundle = !p.app && /bundle|all-access pass/i.test(p.title);
       if (filter === "bundle") return bundle;
       if (filter === "single") return !bundle;
       return p.categories.includes(filter);
     });
-    const price = p => parseFloat(p.price.replace(/[^\d.]/g, "")) || 0;
+    const price = p => p.sortPrice || parseFloat(p.price.replace(/[^\d.]/g, "")) || 0;
     if (sort === "price-asc") list.sort((a, b) => price(a) - price(b));
     if (sort === "price-desc") list.sort((a, b) => price(b) - price(a));
     if (sort === "title") list.sort((a, b) => a.title.localeCompare(b.title));
