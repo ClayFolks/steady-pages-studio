@@ -219,3 +219,7 @@ select{background:var(--card);color:var(--text);border:var(--border);border-radi
  .nav-inner>.main-nav{grid-column:1/-1;grid-row:3;justify-content:space-between;gap:0 10px;flex-wrap:nowrap}
  .main-nav .github-link{position:absolute;right:0;top:13px}
 }
+
+.card-extra-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;margin-top:10px;font-size:12px;font-weight:600}
+.card-extra-link{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.card-extra-link:hover{text-decoration-thickness:2px}

@@ -73,6 +73,17 @@
     buy.append(el("span", "", p.app ? "Open Live App" : "Buy on Payhip"), el("span", "", "→"));
     buy.setAttribute("aria-label", p.app ? "Open " + p.title + " (opens in a new tab)" : "Buy " + p.title + " on Payhip (opens in a new tab)");
     body.append(meta, h, buy);
+    if (p.kofiUrl || p.liveUrl) {
+      const extra = el("div", "card-extra-links");
+      [[p.kofiUrl, "Buy on Ko-fi"], [p.liveUrl, "Open Live App"]].forEach(([href, label]) => {
+        if (!href) return;
+        const link = external("card-extra-link", { url: href });
+        link.textContent = label;
+        link.setAttribute("aria-label", label + " — " + p.title + " (opens in a new tab)");
+        extra.append(link);
+      });
+      body.append(extra);
+    }
     article.append(body);
     return article;
   }
