@@ -849,6 +849,20 @@
       ]
     },
     {
+      "id": "3w74X",
+      "title": "DNS, Subnet & Firewall Workbench Pro Unlock",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/3w74X",
+      "payhipUrl": "https://payhip.com/b/3w74X",
+      "kofiUrl": "https://ko-fi.com/s/eb9a4e33e1",
+      "liveUrl": "https://clayfolks.github.io/dns-subnet-workbench/",
+      "repoUrl": "https://github.com/ClayFolks/dns-subnet-workbench",
+      "image": "covers/dns-subnet-workbench.jpg",
+      "categories": [
+        "apps"
+      ]
+    },
+    {
       "id": "SkimI",
       "title": "Regex & Log Parser Workbench Pro Unlock",
       "price": "$4.99",
@@ -1222,6 +1236,7 @@
     ],
     "apps": [
       "yAgK3",
+      "3w74X",
       "SkimI",
       "CJ7af",
       "CNih5",
