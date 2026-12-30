@@ -10,11 +10,11 @@
     persian: { title: "Persian Classics", description: "Bilingual English and Persian collector's editions.", category: "persian" },
     all: { title: "All Products", description: "The complete collection of books, digital editions, and professional apps." },
     flagship: { title: "Flagship Field Manuals", description: "Our featured collection of practical manuals and illustrated guides.", category: "flagship", parent: "books" },
-    "new-books": { title: "New Releases", description: "Strategy, philosophy, and automotive editions, newly added to the collection.", category: "new-books", parent: "books" }
+    "new-books": { title: "New Releases", description: "Newly added illustrated collector editions, engineering, architecture, esoteric sciences, and bundles.", category: "new-books", parent: "books" }
   };
   const shelves = [
     { key: "flagship", eyebrow: "The signature collection", title: "Flagship Field Manuals" },
-    { key: "new-books", eyebrow: "Just arrived", title: "New Releases — Strategy, Philosophy & Automotive" },
+    { key: "new-books", eyebrow: "Just arrived", title: "New Releases — Illustrated Collector Series & Bundles" },
     { key: "persian", eyebrow: "Timeless literature", title: "Persian Classics Collector's Editions" },
     { key: "apps", eyebrow: "Tools for everyday work", title: "ClayFolks Pro Apps & Developer Tools" }
   ];
@@ -262,7 +262,7 @@
   });
   $("#main").tabIndex = -1;
   $("#sliders").append(el("p", "loading", "Loading the collection…"));
-  fetch("./data/catalog.json")
+  fetch("./data/catalog.json?v=20261229b", { cache: "no-cache" })
     .then(r => { if (!r.ok) throw new Error("Catalog request failed"); return r.json(); })
     .then(data => {
       products = data.products;
