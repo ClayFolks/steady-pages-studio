@@ -89,6 +89,168 @@
       ]
     },
     {
+      "id": "TKH51",
+      "title": "Complete 10-Book Master Knowledge Collection (All 10 Illustrated Collector Editions)",
+      "price": "$64.99",
+      "url": "https://payhip.com/b/TKH51",
+      "payhipUrl": "https://payhip.com/b/TKH51",
+      "image": "covers/complete-10-book-knowledge-bundle.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
+      "id": "uit1R",
+      "title": "Engineering & Infrastructure — 5-Book Collector Bundle",
+      "price": "$29.99",
+      "url": "https://payhip.com/b/uit1R",
+      "payhipUrl": "https://payhip.com/b/uit1R",
+      "image": "covers/engineering-infrastructure-5book-bundle.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
+      "id": "3TnkM",
+      "title": "Architecture, Cities, Sound & Esoteric Sciences — 5-Book Collector Bundle",
+      "price": "$29.99",
+      "url": "https://payhip.com/b/3TnkM",
+      "payhipUrl": "https://payhip.com/b/3TnkM",
+      "image": "covers/architecture-sound-esoteric-5book-bundle.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
+      "id": "6mygb",
+      "title": "Everything About Electrical Engineering (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/6mygb",
+      "payhipUrl": "https://payhip.com/b/6mygb",
+      "image": "covers/01-electrical-engineering.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/75ebb0835e"
+    },
+    {
+      "id": "4frmN",
+      "title": "Everything About Architectural Engineering (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/4frmN",
+      "payhipUrl": "https://payhip.com/b/4frmN",
+      "image": "covers/02-architectural-engineering.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/fff90ed3c5"
+    },
+    {
+      "id": "VzbJp",
+      "title": "Everything About Computer Engineering & Cloud Networking (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/VzbJp",
+      "payhipUrl": "https://payhip.com/b/VzbJp",
+      "image": "covers/03-computer-engineering-cloud-networking.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/f2d0e0d61f"
+    },
+    {
+      "id": "VyfsU",
+      "title": "Musical Notes, Colors, Vibrations & Uplifting Chakra Music (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/VyfsU",
+      "payhipUrl": "https://payhip.com/b/VyfsU",
+      "image": "covers/04-musical-notes-colors-vibrations-chakras.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/de6eded027"
+    },
+    {
+      "id": "5Hz0j",
+      "title": "Everything About Mechanics, Pneumatics & Geometry (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/5Hz0j",
+      "payhipUrl": "https://payhip.com/b/5Hz0j",
+      "image": "covers/05-mechanics-pneumatics-geometry.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/01732c3510"
+    },
+    {
+      "id": "S9yL6",
+      "title": "Alchemy & the Five Ancient Persian Sciences: Kimia, Limia, Himia, Simia & Rimia",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/S9yL6",
+      "payhipUrl": "https://payhip.com/b/S9yL6",
+      "image": "covers/06-alchemy-five-ancient-persian-sciences.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ]
+    },
+    {
+      "id": "WuXEJ",
+      "title": "Everything About City Design & Urban Planning (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/WuXEJ",
+      "payhipUrl": "https://payhip.com/b/WuXEJ",
+      "image": "covers/07-city-design.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
+      "id": "kangi",
+      "title": "Everything About Power Lines & Street Lighting (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/kangi",
+      "payhipUrl": "https://payhip.com/b/kangi",
+      "image": "covers/08-power-lines-street-lighting.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
+      "id": "Zq1MG",
+      "title": "History of Architecture: From Ancient Civilizations to Today (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/Zq1MG",
+      "payhipUrl": "https://payhip.com/b/Zq1MG",
+      "image": "covers/09-history-of-architecture.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
+      "id": "FagS7",
+      "title": "Kabbalah, Tarot & the Zohar (Illustrated Collector's Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/FagS7",
+      "payhipUrl": "https://payhip.com/b/FagS7",
+      "image": "covers/10-kabbalah-tarot-zohar.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ]
+    },
+    {
       "id": "pgTIe",
       "title": "Complete Used Car Inspection & DIY Maintenance Manual",
       "price": "$12.99",
@@ -1215,6 +1377,19 @@
       "UZBDx"
     ],
     "new-books": [
+      "TKH51",
+      "uit1R",
+      "3TnkM",
+      "6mygb",
+      "4frmN",
+      "VzbJp",
+      "VyfsU",
+      "5Hz0j",
+      "S9yL6",
+      "WuXEJ",
+      "kangi",
+      "Zq1MG",
+      "FagS7",
       "pgTIe",
       "t9TVX",
       "W6gSJ",
@@ -1225,6 +1400,7 @@
       "l6bQr"
     ],
     "persian": [
+      "S9yL6",
       "IkcjQ",
       "onYVL",
       "qvg2m",
@@ -1281,6 +1457,19 @@
       "y49XL",
       "cUEu4",
       "UZBDx",
+      "TKH51",
+      "uit1R",
+      "3TnkM",
+      "6mygb",
+      "4frmN",
+      "VzbJp",
+      "VyfsU",
+      "5Hz0j",
+      "S9yL6",
+      "WuXEJ",
+      "kangi",
+      "Zq1MG",
+      "FagS7",
       "pgTIe",
       "t9TVX",
       "W6gSJ",
