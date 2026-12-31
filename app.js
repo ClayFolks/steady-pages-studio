@@ -208,7 +208,7 @@
       if (on) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
-    document.title = (home ? "" : views[view].title + " — ") + "Steady Pages Studio" + (home ? " — Field Manuals, Illustrated Classics & Pro Apps" : "");
+    document.title = (home ? "" : views[view].title + " — ") + (home ? "Steady Pages Studio \u2014 Illustrated Engineering, Architecture & Persian Books, Fitness Guides & Pro Apps" : "Steady Pages Studio");
     if (!home) {
       $("#catalog-title").textContent = query && view === "all" ? "Search Results" : views[view].title;
       $("#catalog-description").textContent = query ? "Showing matches for “" + query + "”." : views[view].description;
