@@ -89,6 +89,58 @@
       ]
     },
     {
+      "id": "AO3MS",
+      "title": "Hydraulic Pipe Network & Water-Hammer Analyzer",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/AO3MS",
+      "liveUrl": "https://clayfolks.github.io/hydraulic-network-analyzer/",
+      "repoUrl": "https://github.com/ClayFolks/hydraulic-network-analyzer",
+      "image": "assets/covers/AO3MS.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ]
+    },
+    {
+      "id": "Cqs9n",
+      "title": "RF Spectrum & Antenna Propagation Workbench",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/Cqs9n",
+      "liveUrl": "https://clayfolks.github.io/rf-antenna-workbench/",
+      "repoUrl": "https://github.com/ClayFolks/rf-antenna-workbench",
+      "image": "assets/covers/Cqs9n.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ]
+    },
+    {
+      "id": "IcHO6",
+      "title": "Gothic Vault & Masonry Thrust-Line Studio",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/IcHO6",
+      "liveUrl": "https://clayfolks.github.io/gothic-vault-thrust-studio/",
+      "repoUrl": "https://github.com/ClayFolks/gothic-vault-thrust-studio",
+      "image": "assets/covers/IcHO6.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ]
+    },
+    {
+      "id": "NVTCK",
+      "title": "Seismic Waveform & Structural Resonance Lab",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/NVTCK",
+      "liveUrl": "https://clayfolks.github.io/seismic-resonance-lab/",
+      "repoUrl": "https://github.com/ClayFolks/seismic-resonance-lab",
+      "image": "assets/covers/NVTCK.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ]
+    },
+    {
       "id": "TKH51",
       "title": "Complete 10-Book Master Knowledge Collection (All 10 Illustrated Collector Editions)",
       "price": "$64.99",
@@ -1385,6 +1437,10 @@
       "UZBDx"
     ],
     "new-books": [
+      "NVTCK",
+      "IcHO6",
+      "Cqs9n",
+      "AO3MS",
       "TKH51",
       "uit1R",
       "3TnkM",
@@ -1419,6 +1475,10 @@
       "uaA0E"
     ],
     "apps": [
+      "NVTCK",
+      "IcHO6",
+      "Cqs9n",
+      "AO3MS",
       "yAgK3",
       "3w74X",
       "SkimI",
