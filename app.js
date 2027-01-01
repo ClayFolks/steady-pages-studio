@@ -262,7 +262,7 @@
   });
   $("#main").tabIndex = -1;
   $("#sliders").append(el("p", "loading", "Loading the collection…"));
-  fetch("./data/catalog.json?v=20270101a", { cache: "no-cache" })
+  fetch("./data/catalog.json?v=20270101b", { cache: "no-cache" })
     .then(r => { if (!r.ok) throw new Error("Catalog request failed"); return r.json(); })
     .then(data => {
       products = data.products;

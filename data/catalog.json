@@ -89,6 +89,101 @@
       ]
     },
     {
+      "id": "vMKkn",
+      "title": "The Chemical History of a Candle — Michael Faraday — Persian Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/vMKkn",
+      "payhipUrl": "https://payhip.com/b/vMKkn",
+      "image": "assets/covers/vMKkn.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/4ffc257e5b"
+    },
+    {
+      "id": "my8wJ",
+      "title": "The Corpus Hermeticum: The Divine Pymander — Hermes Trismegistus — Persian Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/my8wJ",
+      "payhipUrl": "https://payhip.com/b/my8wJ",
+      "image": "assets/covers/my8wJ.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/6691a7552d"
+    },
+    {
+      "id": "kW5MO",
+      "title": "The U.S. Power Grid & Energy Infrastructure: An Illustrated Encyclopedia & Atlas (Collector Edition with 4 National Maps)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/kW5MO",
+      "payhipUrl": "https://payhip.com/b/kW5MO",
+      "image": "assets/covers/kW5MO.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/c243ed64b8"
+    },
+    {
+      "id": "5qvCy",
+      "title": "The U.S. Water, Dams & Aqueducts Atlas: Engineering America’s Waterways (Illustrated Collector Edition with 4 National Maps)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/5qvCy",
+      "payhipUrl": "https://payhip.com/b/5qvCy",
+      "image": "assets/covers/5qvCy.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/1bd8dfecc0"
+    },
+    {
+      "id": "9qlck",
+      "title": "How Great Mechanical Machines Work: Patent Plates, Cutaways & Engineering Principles (Illustrated Collector Edition)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/9qlck",
+      "payhipUrl": "https://payhip.com/b/9qlck",
+      "image": "assets/covers/9qlck.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/0b877fc155"
+    },
+    {
+      "id": "nhXTu",
+      "title": "The Book of Fixed Stars — Abd al-Rahman al-Sufi — Bilingual Persian–English Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/nhXTu",
+      "payhipUrl": "https://payhip.com/b/nhXTu",
+      "image": "assets/covers/nhXTu.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/14b6eba459"
+    },
+    {
+      "id": "pE8iF",
+      "title": "Ancient Persian Engineering: Qanats, Windcatchers (Badgir) & Domes — Bilingual Persian–English Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/pE8iF",
+      "payhipUrl": "https://payhip.com/b/pE8iF",
+      "image": "assets/covers/pE8iF.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/50eb872a71"
+    },
+    {
       "id": "2S9kj",
       "title": "The U.S. Transportation System: Roads, Highways, Railways, Airways & Waterways (115-Page Illustrated Edition with 7-Map Atlas)",
       "price": "$9.99",
@@ -1614,6 +1709,13 @@
       "UZBDx"
     ],
     "new-books": [
+      "vMKkn",
+      "my8wJ",
+      "kW5MO",
+      "5qvCy",
+      "9qlck",
+      "nhXTu",
+      "pE8iF",
       "2S9kj",
       "dDQvK",
       "HSebk",
@@ -1653,6 +1755,10 @@
       "l6bQr"
     ],
     "persian": [
+      "vMKkn",
+      "my8wJ",
+      "nhXTu",
+      "pE8iF",
       "Zc3On",
       "KFtl1",
       "CXxeb",
@@ -1724,6 +1830,13 @@
       "y49XL",
       "cUEu4",
       "UZBDx",
+      "vMKkn",
+      "my8wJ",
+      "kW5MO",
+      "5qvCy",
+      "9qlck",
+      "nhXTu",
+      "pE8iF",
       "2S9kj",
       "HSebk",
       "Zc3On",
