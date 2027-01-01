@@ -89,6 +89,147 @@
       ]
     },
     {
+      "id": "2S9kj",
+      "title": "The U.S. Transportation System: Roads, Highways, Railways, Airways & Waterways (115-Page Illustrated Edition with 7-Map Atlas)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/2S9kj",
+      "payhipUrl": "https://payhip.com/b/2S9kj",
+      "image": "assets/covers/2S9kj.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/b0d6a7bb4e"
+    },
+    {
+      "id": "dDQvK",
+      "title": "Equity Strategy & Factor Backtest Terminal",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/dDQvK",
+      "payhipUrl": "https://payhip.com/b/dDQvK",
+      "liveUrl": "https://clayfolks.github.io/equity-factor-backtester/",
+      "repoUrl": "https://github.com/ClayFolks/equity-factor-backtester",
+      "image": "assets/covers/dDQvK.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/95892c0cf4",
+      "techStack": "TypeScript, JavaScript, HTML5 Canvas, CSS3, Python (FastAPI + NumPy), SQL/SQLite, JSON, CSV"
+    },
+    {
+      "id": "HSebk",
+      "title": "The U.S. Dollar & Global Money: From Colonial Notes to the Petrodollar, Stock Markets, Bitcoin & the Microchip-Dollar Era",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/HSebk",
+      "payhipUrl": "https://payhip.com/b/HSebk",
+      "image": "assets/covers/HSebk.jpg",
+      "categories": [
+        "new-books",
+        "books"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/9e315cab1f"
+    },
+    {
+      "id": "16Bpn",
+      "title": "Multi-Asset Macro & Portfolio Risk Terminal",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/16Bpn",
+      "payhipUrl": "https://payhip.com/b/16Bpn",
+      "liveUrl": "https://clayfolks.github.io/market-macro-portfolio-terminal/",
+      "repoUrl": "https://github.com/ClayFolks/market-macro-portfolio-terminal",
+      "image": "assets/covers/16Bpn.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/e13f1e1106",
+      "techStack": "TypeScript, JavaScript, HTML5 Canvas, CSS3, Rust, Go REST API, JSON, CSV"
+    },
+    {
+      "id": "k8Csa",
+      "title": "ClayFolks Pro Apps Bundle 4 — 10 Pro Apps",
+      "price": "$29.99",
+      "url": "https://payhip.com/b/k8Csa",
+      "payhipUrl": "https://payhip.com/b/k8Csa",
+      "image": "assets/covers/k8Csa.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/c6e9746141"
+    },
+    {
+      "id": "Zc3On",
+      "title": "The Science of Sound & Verse in Persian Art (Rumi & Hafez)",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/Zc3On",
+      "payhipUrl": "https://payhip.com/b/Zc3On",
+      "image": "assets/covers/Zc3On.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/e99f54ab21"
+    },
+    {
+      "id": "KFtl1",
+      "title": "The Kybalion — Persian Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/KFtl1",
+      "payhipUrl": "https://payhip.com/b/KFtl1",
+      "image": "assets/covers/KFtl1.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/26b6c92ee9"
+    },
+    {
+      "id": "CXxeb",
+      "title": "The Secret Teachings of All Ages — Persian Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/CXxeb",
+      "payhipUrl": "https://payhip.com/b/CXxeb",
+      "image": "assets/covers/CXxeb.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/1b180b19ef"
+    },
+    {
+      "id": "F3r8u",
+      "title": "Relativity: The Special and General Theory — Albert Einstein — Persian Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/F3r8u",
+      "payhipUrl": "https://payhip.com/b/F3r8u",
+      "image": "assets/covers/F3r8u.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/9cd7318688"
+    },
+    {
+      "id": "dIV6W",
+      "title": "My Inventions: The Autobiography of Nikola Tesla — Persian Collector Edition",
+      "price": "$9.99",
+      "url": "https://payhip.com/b/dIV6W",
+      "payhipUrl": "https://payhip.com/b/dIV6W",
+      "image": "assets/covers/dIV6W.jpg",
+      "categories": [
+        "new-books",
+        "books",
+        "persian"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/f44385caaf"
+    },
+    {
       "id": "3Schp",
       "title": "Optical Lens & Ray-Tracing Bench",
       "price": "$4.99",
@@ -1473,6 +1614,16 @@
       "UZBDx"
     ],
     "new-books": [
+      "2S9kj",
+      "dDQvK",
+      "HSebk",
+      "16Bpn",
+      "k8Csa",
+      "Zc3On",
+      "KFtl1",
+      "CXxeb",
+      "F3r8u",
+      "dIV6W",
       "3Schp",
       "LkJzY",
       "NVTCK",
@@ -1502,6 +1653,11 @@
       "l6bQr"
     ],
     "persian": [
+      "Zc3On",
+      "KFtl1",
+      "CXxeb",
+      "F3r8u",
+      "dIV6W",
       "S9yL6",
       "IkcjQ",
       "onYVL",
@@ -1513,6 +1669,9 @@
       "uaA0E"
     ],
     "apps": [
+      "dDQvK",
+      "k8Csa",
+      "16Bpn",
       "3Schp",
       "LkJzY",
       "NVTCK",
@@ -1565,6 +1724,13 @@
       "y49XL",
       "cUEu4",
       "UZBDx",
+      "2S9kj",
+      "HSebk",
+      "Zc3On",
+      "KFtl1",
+      "CXxeb",
+      "F3r8u",
+      "dIV6W",
       "TKH51",
       "uit1R",
       "3TnkM",
