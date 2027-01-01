@@ -89,6 +89,38 @@
       ]
     },
     {
+      "id": "3Schp",
+      "title": "Optical Lens & Ray-Tracing Bench",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/3Schp",
+      "payhipUrl": "https://payhip.com/b/3Schp",
+      "liveUrl": "https://clayfolks.github.io/optical-lens-ray-tracer/",
+      "repoUrl": "https://github.com/ClayFolks/optical-lens-ray-tracer",
+      "image": "assets/covers/3Schp.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/080778610a",
+      "techStack": "TypeScript, HTML5 Canvas, CSS3, Python (FastAPI, NumPy), SQL/SQLite, RESTful API, JSON"
+    },
+    {
+      "id": "LkJzY",
+      "title": "Orbital Transfer & Delta-V Mission Planner",
+      "price": "$4.99",
+      "url": "https://payhip.com/b/LkJzY",
+      "payhipUrl": "https://payhip.com/b/LkJzY",
+      "liveUrl": "https://clayfolks.github.io/orbital-transfer-mission-planner/",
+      "repoUrl": "https://github.com/ClayFolks/orbital-transfer-mission-planner",
+      "image": "assets/covers/LkJzY.jpg",
+      "categories": [
+        "new-books",
+        "apps"
+      ],
+      "kofiUrl": "https://ko-fi.com/s/eb68268f66",
+      "techStack": "TypeScript, HTML5 Canvas, CSS3, Rust, Go (RESTful API), JSON"
+    },
+    {
       "id": "AO3MS",
       "title": "Hydraulic Pipe Network & Water-Hammer Analyzer",
       "price": "$4.99",
@@ -1441,6 +1473,8 @@
       "UZBDx"
     ],
     "new-books": [
+      "3Schp",
+      "LkJzY",
       "NVTCK",
       "IcHO6",
       "Cqs9n",
@@ -1479,6 +1513,8 @@
       "uaA0E"
     ],
     "apps": [
+      "3Schp",
+      "LkJzY",
       "NVTCK",
       "IcHO6",
       "Cqs9n",

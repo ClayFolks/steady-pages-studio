@@ -141,7 +141,7 @@ h2{font-size:1rem;line-height:1.4;margin:14px 0 8px}h2 a{color:#f6f0e5}.seo-card
 </div></main>
 <footer><div class="wrap">Steady Pages Studio / ClayFolks · Farbod Yekta · <a href="https://github.com/ClayFolks">GitHub</a></div></footer>
 <script>
-fetch('../../data/catalog.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(data=>{
+fetch('../../data/catalog.json?v=20261231c',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(data=>{
  const products=new Map(data.products.map(p=>[p.id,p]));
  document.querySelectorAll('[data-product]').forEach(card=>{
   const p=products.get(card.dataset.product);
